@@ -1,7 +1,7 @@
 
 
 ### Expectations
-* 10ish hours of work a week
+* 10ish hours of work a week (for 4 credits)
     * 6 hours on work outside of class
     * 4 hours in meetings with other students or Paul
 * a weekly dev diary which will include code blocks and screen shots
@@ -24,7 +24,7 @@ Current Focus:
 
 <br>
 
-### Action Items:
+### Action Items
 
 Reading files: Ellie, Rain
 
