@@ -2,7 +2,14 @@ Welcome to the smarty-plants wiki!
 
 ## Dev Diary
 
-Each week, write how many hours you'd like to spend on Smarty Plants,
-and what you'll do.
+Each week
+* write how many hours you'd like to spend on Smarty Plants
+* what you'll do
+* how many hours you spent on Smarty Plants last week 
+* how your learning and work went, questions and challenges that came up 
+  * you can create GitHub issues for questions, or add to questions of your classmates, for easier conversation tracking 
+
+* Use screenshots, which you can copy and paste directly into GitHub markdown 
+* Use codeblocks, for code snippets or error stack traces, to be specific about the code you are thinking about 
 
 [Paul Pham Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Paul%E2%80%90Pham%E2%80%90Smarty%E2%80%90Plants%E2%80%90Dev%E2%80%90Diary)
