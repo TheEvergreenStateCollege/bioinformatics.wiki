@@ -1,6 +1,6 @@
-## 04/05 Meeting Notes
 
-**Expectations:**
+
+### Expectations
 * 10ish hours of work a week
     * 6 hours on work outside of class
     * 4 hours in meetings with other students or Paul
@@ -8,7 +8,8 @@
 
 <br>
 
-**Current Project Focus:**
+### Project Outline
+Current Focus:
 * reading files into memory (data into vectors)
 * find a way to do graphs in rust (doubly linked has to be written in unsafe unless it's matrix representation)(adjacency matrices)
 * suffix trees
@@ -23,7 +24,7 @@
 
 <br>
 
-**Action Items:**
+### Action Items:
 
 Reading files: Ellie, Rain
 
