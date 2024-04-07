@@ -1,5 +1,12 @@
 # Paul Pham Smarty Plants Dev Diary
 
+## 2024-04-06
+
+Uploaded Kelsea Jewell's short talk on sequencing software, and tasks within the genome sequencing pipeline.
+
+2023-11-03 mRNA Sequencing with Kelsea Jewell
+https://youtu.be/xTQK6NP1ZZE
+
 ## 2024-04-05
 
 My goal is to spend four hours on Smarty Plants this week. My goal is to work on Rust interfaces between
