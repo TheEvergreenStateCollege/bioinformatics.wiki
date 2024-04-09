@@ -17,3 +17,5 @@ Each week
 [Paul Pham Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Paul%E2%80%90Pham%E2%80%90Smarty%E2%80%90Plants%E2%80%90Dev%E2%80%90Diary)
 
 [Cassidy Wilson Development Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Cassidy-Development-Diary)
+
+[Rain Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Rain-Dev-Diary)
