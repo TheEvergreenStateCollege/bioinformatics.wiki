@@ -28,7 +28,7 @@
 
 - We started with a check-in about where everyone is at (high-level).
 	- Dom: thinks that thinking about what a suffix tree will look like will happen after the graph work is off the ground
-	- Taylor: is researching different graph possibilities, how we'd implement it, error corrections, and determining k-mber length (dynamic k-mbers).
+	- Taylor: is researching different graph possibilities, how we'd implement it, error corrections, and determining k-mer length (dynamic k-mers).
 	- Cassidy: has been watching videos on circuits and paths and making an adjacency implementation. 
 	- Rain: is learning Rust and has found resources for C++ programmers.
 	- Dee Dee: Has been researching file and String operations in rust.
