@@ -1,5 +1,9 @@
 # Paul Pham Smarty Plants Dev Diary
 
+## 2024-04-08
+
+Work on getting all team members added back to Science Safety canvas course and keys issued for the Nancy Murray lab.
+
 ## 2024-04-06
 
 Uploaded Kelsea Jewell's short talk on sequencing software, and tasks within the genome sequencing pipeline.
