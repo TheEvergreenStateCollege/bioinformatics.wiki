@@ -1,6 +1,8 @@
 # A Page for shared resources so they don't get lost on the Discord
 
-## RUST GPU POSSIBILITIES
+### RUST GPU OPTIONS
+
+[Vulkan Compute API Rust Tutorial] (https://kylemayes.github.io/vulkanalia/)
 
 [An absolute beginners guide to WGPU](https://zdgeier.com/wgpuintro.html)
 
@@ -14,7 +16,7 @@
 
 [Safe rust wrapper around CUDA toolkit](https://github.com/coreylowman/cudarc)
 
-## RUST
+### RUST
 
 [Rust for C++ programmers](https://github.com/nrc/r4cppp?tab=readme-ov-file)
 
@@ -23,7 +25,7 @@
 [Rust Reference Counter](https://doc.rust-lang.org/std/rc/struct.Rc.html)
 
 
-## GRAPHS
+### GRAPHS
 
 [Graph Theory Playlist](https://youtube.com/playlist?list=PLDV1Zeh2NRsDGO4--qE8yH72HFL1Km93P&si=laq1KlwcxyuSQNYH)
 //An excellent medium level overview of Graph Theory.
@@ -37,7 +39,7 @@
 [Eulerian Path/Circuit algorithm (Hierholzer's algorithm)](https://www.youtube.com/watch?v=8MpoO2zA2l4)
 //Our solution should be a Eulerian walk/path, here's a good video describing what we'll need.
 
-## MATH!
+### MATH
 [Adjacency matrix](https://en.m.wikipedia.org/wiki/Adjacency_matrix)
 //Key to understand adjacency matrices for digraphs
 
