@@ -14,7 +14,7 @@ A Page for shared resources so they don't get lost on the Discord
 
 [De Bruijn graph](https://en.m.wikipedia.org/wiki/De_Bruijn_graph)
 
-[Adjacency Matrices for Digraphs] (https://www.youtube.com/watch?v=QWpp19MSw0g)
+[Adjacency matrices for digraphs](https://www.youtube.com/watch?v=QWpp19MSw0g)
 
 [master-thesis Rust GPU Programming](https://github.com/dssgabriel/master-thesis/tree/main/src)
 
