@@ -2,7 +2,7 @@
 
 ### RUST GPU OPTIONS
 
-[Vulkan API Rust (Includes for compute) Tutorial] (https://kylemayes.github.io/vulkanalia/)
+[Vulkan API Rust, Includes for compute] (https://kylemayes.github.io/vulkanalia/)
 
 [An absolute beginners guide to WGPU](https://zdgeier.com/wgpuintro.html)
 
