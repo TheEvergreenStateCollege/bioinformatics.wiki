@@ -1,21 +1,6 @@
 # A Page for shared resources so they don't get lost on the Discord
 
-### RUST GPU OPTIONS
 
-[Vulkan API Rust for compute] (https://kylemayes.github.io/vulkanalia/)
-//If decide to use Vulkan with native Rust support this seems like a solid tutorial.
-
-[An absolute beginners guide to WGPU](https://zdgeier.com/wgpuintro.html)
-
-[GPU Programming in Rust](https://github.com/gfx-rs/wgpu)
-
-[master-thesis Rust GPU Programming](https://github.com/dssgabriel/master-thesis/tree/main/src)
-
-[Rust CUDA](https://github.com/Rust-GPU/Rust-CUDA)
-
-[Hardware-Accelerated Rust Profiling](https://github.com/cea-hpc/HARP)
-
-[Safe rust wrapper around CUDA toolkit](https://github.com/coreylowman/cudarc)
 
 ### RUST
 
@@ -46,6 +31,26 @@
 
 [Adjacency matrices for digraphs](https://www.youtube.com/watch?v=QWpp19MSw0g)
 //De Bruijn Graphs are directed so we'll need to use adjacency matrices in this form.
+
+
+
+
+### RUST GPU OPTIONS
+
+[Vulkan API Rust for compute] (https://kylemayes.github.io/vulkanalia/)
+//If decide to use Vulkan with native Rust support this seems like a solid tutorial.
+
+[An absolute beginners guide to WGPU](https://zdgeier.com/wgpuintro.html)
+
+[GPU Programming in Rust](https://github.com/gfx-rs/wgpu)
+
+[master-thesis Rust GPU Programming](https://github.com/dssgabriel/master-thesis/tree/main/src)
+
+[Rust CUDA](https://github.com/Rust-GPU/Rust-CUDA)
+
+[Hardware-Accelerated Rust Profiling](https://github.com/cea-hpc/HARP)
+
+[Safe rust wrapper around CUDA toolkit](https://github.com/coreylowman/cudarc)
 
 
 
