@@ -4,7 +4,7 @@ What I want to do: I want to keep studying Rust as I have no background in it. I
 
 My goal this week is to put 12 hours into Smarty Plants.
 
-Hrs: 13
+Hrs Count: 13
 
 
 ## 4/5 (3hr)
