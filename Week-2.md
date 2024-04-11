@@ -4,6 +4,9 @@ What I want to do: I want to keep studying Rust as I have no background in it. I
 
 My goal this week is to put 12 hours into Smarty Plants.
 
+Hrs: 13
+
+
 ## 4/5 (3hr)
 
 
@@ -13,13 +16,13 @@ I spent 3 hours reading up on De Bruijn Graphs as that seems to be what the pape
 
 Spent an hour reading the Smarty Plants repo and responding to an issue.
 
-## 4/7
+## 4/7 (1hr)
 
-Spent an hour studying Rust (1hr)
+Spent an hour studying Rust 
 
-## 4/8
+## 4/8 (4hr)
 
-Spent four hours studying De Bruijn Graphs and Rust. (4hr)
+Spent four hours studying De Bruijn Graphs and Rust.
 
 ## 4/10 (4hr)
 
