@@ -1,7 +1,7 @@
 # Taylor Dev Diary
 
 ## Week 2
-_**What I want to do:** _I want to keep studying Rust as I have no background in it. I think I've become the designated maths person, so I want to spend a lot time ensuring I have a solid understanding of De Bruijn graphs to help the team.
+What I want to do: I want to keep studying Rust as I have no background in it. I think I've become the designated maths person, so I want to spend a lot time ensuring I have a solid understanding of De Bruijn graphs to help the team.
 
 My goal this week is to put 12 hours into Smarty Plants.
 
