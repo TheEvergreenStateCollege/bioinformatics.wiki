@@ -1,5 +1,6 @@
 # Taylor Dev Diary
 
+## Week 2
 What I want to do: I want to keep studying Rust as I have no background in it. I think I've become the designated maths person, so I want to spend a lot time ensuring I have a solid understanding of De Bruijn graphs to help the team.
 
 My goal this week is to put 12 hours into Smarty Plants.
@@ -7,7 +8,7 @@ My goal this week is to put 12 hours into Smarty Plants.
 [Hrs Count: 13]
 
 
-## 4/5 (3hr)
+### 4/5 (3hr)
 
 
 I spent 3 hours reading up on De Bruijn Graphs as that seems to be what the paper suggests, and sent some ideas to Cassidy and Gavin. This will take some time to implement.
@@ -16,15 +17,15 @@ I spent 3 hours reading up on De Bruijn Graphs as that seems to be what the pape
 
 Spent an hour reading the Smarty Plants repo and responding to an issue.
 
-## 4/7 (1hr)
+### 4/7 (1hr)
 
 Spent an hour studying Rust 
 
-## 4/8 (4hr)
+### 4/8 (4hr)
 
 Spent four hours studying De Bruijn Graphs and Rust.
 
-## 4/10 (4hr)
+### 4/10 (4hr)
 
 Spent 2 hours this morning, first looking over graph.rs and what we have so far. I also noted in the discord that we should make sure we can record adjacency matrix for digraphs properly which led to a question regarding if we need to have knowledge of previous nodes. I believe since it's a digraph we only need knowledge of the next node at least for construction. I sent a video in the discord. 
 
