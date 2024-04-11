@@ -1,4 +1,4 @@
-##Taylor Dev Diary
+# Taylor Dev Diary
 
 What I want to do: I want to keep studying Rust as I have no background in it. I think I've become the designated maths person, so I want to spend a lot time ensuring I have a solid understanding of De Bruijn Graphs to help the team.
 
