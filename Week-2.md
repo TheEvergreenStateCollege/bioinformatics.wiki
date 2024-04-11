@@ -6,7 +6,6 @@ My goal this week is to put 12 hours into Smarty Plants.
 
 ## 4/5 (3hr)
 
-My goal this week is to put 12 hours into Smarty Plants.
 
 I spent 3 hours reading up on De Bruijn Graphs as that seems to be what the paper suggests, and sent some ideas to Cassidy and Gavin. This will take some time to implement.
 
