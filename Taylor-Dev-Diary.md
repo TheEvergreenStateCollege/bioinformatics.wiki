@@ -5,7 +5,7 @@ What I want to do: I want to keep studying Rust as I have no background in it. I
 
 My goal this week is to put 12 hours into Smarty Plants.
 
-_**[Hrs Count: 13]**_
+_**[Hrs Count: 14]**_
 
 
 ### 4/5 (3hr)
@@ -32,3 +32,7 @@ Spent 2 hours this morning, first looking over graph.rs and what we have so far.
 I also reorganized the resources page and added headers for ease of use when navigating. I also added some resources I think the group will find helpful.
 
 Spent 2 additional hours this afternoon continuing my studying and work.
+
+### 4/11 (1hr)
+
+Spent an hour this morning looking into what might be needed from the reads so like I/O. Realized that the FATSFA file has a read id with read={id}. Posted a message in the discord.
