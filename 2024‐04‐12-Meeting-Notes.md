@@ -5,7 +5,7 @@
 - Dom
 - Cassidy
 - Ellie
-- Gavin (appsent)
+- Gavin (absent)
 - Rain
 - Taylor  
 - Paul
@@ -19,32 +19,36 @@
 - 
 
 ### New Business
--
+- 
 
 ### NOTES
-- base
+## Questions formed:
 	- indent
-- Questions formed
+- General management
 	- What are our goals?
-	- what, EXACTLY to do...
-
+		- what, EXACTLY are we doing?...
 	- How does our graph work thus far?
+- Rust
+	- Rust: how to write it?
+ 	- File Hierarchy for rust. What does cargo want? (also an organization question)
+	- unit tests, how does rust do that?
+- Graph
 	- What does our graph need to become (de bruijn graph)
 	- What is a de bruijn graph?
-	- What is a k-mer? (I know that's graph thing not a dna thing)
+		- is it weighted?
+		- What is a k-mer? 
+- bio
 	- What even is read alignment?
 
 	- We care about read ids, right? (probably, for error correction)
 		- should check if they are unique between files.
 	- DNA RNA, what is it good for. (absolutely something) 
-
-	- Rust: how to write it?
- 	- File Hierarchy for rust. What does cargo want? (also an organization question)
-	- unit tests, how does rust do that?
-	- genomic glossory? (what even is that)
-
+- string operations
 	- Why suffix trees? (because fast)
 	- split strings but rust?
+-misc
+	- genomic glossory? (what even is that)
+
 ### ACTION ITEMS
 
 1. numbered
