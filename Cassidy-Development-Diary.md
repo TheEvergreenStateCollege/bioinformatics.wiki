@@ -6,3 +6,5 @@
 * What I'd like to do: Research DNA and CUDA with RUST, and start the initial graphing implementation
 * How many hours I spent last week: 6
 * How my learning went: I tried reading the paper linked in the README, got confused, and tried watching so videos. Still confused.
+
+I watched a few videos on Eulerian paths, and started implementing an adjacency matrix based graph. I also talked with Gavin quite a bit about the best way forward, and whether we should be doing read alignment instead of sequencing.
