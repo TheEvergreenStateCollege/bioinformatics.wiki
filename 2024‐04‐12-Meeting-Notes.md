@@ -37,16 +37,15 @@
 	- What is a de bruijn graph?
 		- is it weighted?
 		- What is a k-mer? 
-- bio
+- Bio
 	- What even is read alignment?
-
 	- We care about read ids, right? (probably, for error correction)
 		- should check if they are unique between files.
 	- DNA RNA, what is it good for. (absolutely something) 
-- string operations
+- String Operations
 	- Why suffix trees? (because fast)
 	- split strings but rust?
--misc
+- Misc
 	- genomic glossory? (what even is that)
 
 ### ACTION ITEMS
