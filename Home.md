@@ -21,3 +21,5 @@ Each week
 [Rain Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Rain-Dev-Diary)
 
 [Doms Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Dominic-Dev-Diary)
+
+[Dee Dee Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Dee-Dee-Dev%E2%80%90Diary)
