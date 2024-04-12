@@ -16,6 +16,12 @@ Finally, I want to do more research in order to better understand the graph algo
 I've also been reading through resources posted in the discord and the readme and trying to understand them. I've had mixed success with that. Some of them have definitely gone over my head even trying to read them multiple times. 
 
 
+**Questions**
+
+How are suffix trees going to be used for data preprocessing? 
+I understand that Suffix trees are good for finding patterns in DNA, but I'm confused at how they will be used for data preprocessing. Once patterns are found are they then sent over to the graph algorithm?
+
+
 
 **Hours Spent:** ~6
    
