@@ -19,3 +19,5 @@ Each week
 [Cassidy Wilson Development Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Cassidy-Development-Diary)
 
 [Rain Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Rain-Dev-Diary)
+
+[Doms Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Dominic-Dev-Diary)
