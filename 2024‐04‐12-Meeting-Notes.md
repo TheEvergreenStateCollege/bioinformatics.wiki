@@ -57,8 +57,20 @@
 
 1. numbered
 	- indent
+
+1. Read Alignment
+- Rain, Taylor, Ellie, Dee Dee
+- explore different approaches
+
+2. I/O
+- Gavin, Cassidy
+- how are we reading them, what detail are we leaving in and out?
+
+3. Suffix Trees
+- Dom
+
 ### NEXT MEETING’S AGENDA
-- 
+- Give a short presentation on the Topics
 
 ### Questions Collected Today
 
