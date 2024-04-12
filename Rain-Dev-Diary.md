@@ -21,7 +21,8 @@ I've also been reading through resources posted in the discord and the readme an
 How are suffix trees going to be used for data preprocessing? 
 I understand that Suffix trees are good for finding patterns in DNA, but I'm confused at how they will be used for data preprocessing. Once patterns are found are they then sent over to the graph algorithm?
 
-What are our community goals?
+What are our community goals and expectations?
+
 
 
 **Hours Spent:** ~6
