@@ -50,6 +50,11 @@
 
 ### ACTION ITEMS
 
+1. Paul
+   - present our understanding of read alignment versus sequencing to Nancy Murray for feedback
+   - share biologist feedback for our previous questions
+   - invite to a future meeting
+
 1. numbered
 	- indent
 ### NEXT MEETING’S AGENDA
