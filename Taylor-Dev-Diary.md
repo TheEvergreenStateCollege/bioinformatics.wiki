@@ -36,3 +36,9 @@ Spent 2 additional hours this afternoon continuing my studying and work.
 ### 4/11 (1hr)
 
 Spent an hour this morning looking into what might be needed from the reads so like I/O. Realized that the FATSFA file has a read id with read={id}. Posted a message in the discord.
+
+### 4/12 (2hr)
+
+I think we had a good meeting this morning. 
+
+Also spent about two hours this afternoon reading about read alignment and suffix trees. I also posed a question to the discord regarding our read lengths and had a small conversation with Dom and Gavin about that. It seems in using read alignment that certain algorithms work better with certain read lengths but I think given our goal to build a more general program it’s perhaps best to just be indifferent towards read lengths and have for now an algorithm that’s decent for either short or long reads so I’ll look more into that this weekend and as a group as we can decide the best path forward with the algorithm.
