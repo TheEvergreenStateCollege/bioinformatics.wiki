@@ -12,3 +12,4 @@ I watched a few videos on Eulerian paths, and started implementing an adjacency 
 ## Week 3
 
 * I organized Gavin's code
+* I helped Gavin setup the code for reading FASTA files, and making a naive read alignment function.
