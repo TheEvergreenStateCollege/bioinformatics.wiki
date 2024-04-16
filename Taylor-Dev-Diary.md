@@ -11,7 +11,7 @@ My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pai
 
 Spent a lot of time considering our options with Suffix Trees specifically. My understanding so far is that in read alignment the suffix tree will only need to be constructed for the reference genome, given its length is often very large this is where the indexing becomes an important tool. I believe this means also that it’s probably best for us to get a working “Tree constructor” up and running ASAP in Rust so we can know exactly how we’ll use it with our chosen read alignment algorithm.
 
-The most common algorithms seem to be Ukkonen’s and McCreights. The former seems to offer more efficient construction. So, I lean towards that but it’s also substantially more complicated. However, I personally would choose to go with Ukkonen’s as there’s a far larger collection of resources for understanding it compared to McCreight’s. I can spend most of my time this week on learning/implementing this with Dom so that by Friday or in the next week we can have a working suffix tree constructor?
+The most common algorithms seem to be Ukkonen’s and McCreights. The former seems to offer more efficient construction. So, I lean towards that but it’s also substantially more complicated. Additionally I would choose to go with Ukkonen’s as there’s a far larger collection of resources for understanding it compared to McCreight’s. I can spend most of my time this week on learning/implementing this with Dom so that by Friday or in the next week we can have a working suffix tree constructor?
 
 ### 4/14 (1hr)
 
