@@ -28,6 +28,10 @@ The most common algorithms seem to be Ukkonen’s and McCreights. The former see
 
 Spent about an hour today reading specifically on suffix trees and posted some questions and comments in the discord along with resources.
 
+
+
+
+
 ## Week 2
 What I want to do: I want to keep studying Rust as I have no background in it. I think I've become the designated maths person, so I want to spend a lot time ensuring I have a solid understanding of De Bruijn graphs to help the team.
 
