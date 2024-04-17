@@ -6,7 +6,7 @@ What I want to do: Since we're moving to read-alignment it seems, I'll look furt
 My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
 
 
-### 4/16 (3hr)
+### 4/16 (4hr)
 
 Had a good meeting today, I think the plan is to meetup soon (perhaps before Friday?) And we can all pair program with myself focusing on explaining and helping implement the algorithm the best I can. 
 
