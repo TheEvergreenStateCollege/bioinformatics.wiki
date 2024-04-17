@@ -6,6 +6,17 @@ What I want to do: Since we're moving to read-alignment it seems, I'll look furt
 My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
 
 
+### 4/16 (3hr)
+
+Had a good meeting today, I think the plan is to meetup soon (perhaps before Friday?) And we can all pair program with myself focusing on explaining and helping implement the algorithm the best I can. 
+
+Got home from a long day and studied the algorithm further (Ukkonen's), I think it's slowly making more sense. 
+
+I'm mainly using this as my reference in case anyone else is interested.
+[Ukkonen's Suffix Tree Algorithm](https://www.baeldung.com/cs/ukkonens-suffix-tree-algorithm)
+
+
+
 
 ### 4/15 (4hr)
 
