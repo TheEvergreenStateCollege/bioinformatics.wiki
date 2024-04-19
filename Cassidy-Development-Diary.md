@@ -15,3 +15,5 @@ I watched a few videos on Eulerian paths, and started implementing an adjacency 
 * I helped Gavin setup the code for reading FASTA files, and making a naive read alignment function.
 * I watched this video: https://www.youtube.com/watch?v=axVN-SoPdOY
 * I added a `serialize` method to `Fragment`.
+* I watched this video: https://www.youtube.com/watch?v=Oj1wKc3CRL0
+* I made a very simple tree data structure that uses `Option<Rc<Leaf<T>>>` to allow multiple ownership of leaves.
