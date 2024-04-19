@@ -10,6 +10,18 @@ What I want to do: Since we're moving to read-alignment it seems, I'll look furt
 
 My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
 
+### 4/18 (8hr)
+
+Started working at like 9:30 and stopping as I write this at 5:30. Went to the library and saw Dominic and Gavin and we discussed the papers for Ukkonen's further. 
+
+### 4/17 (5hr)
+
+Spent about 2 hours in the morning then 3 in the afternoon reading the thesis linked below. Also just working to understand both. I think I have a decent understanding of both so far so now just looking at edge case differences between Ukkonen's and McCreight's and seeing if there's any big plus or con to using either.
+
+[Implementation of Suffix Trees Using Two Linear Time Algorithms And Their Application To String Matching](https://favtutor.com/blogs/ukkonen-algorithm-suffix-tree)
+
+
+
 
 ### 4/16 (4hr)
 
