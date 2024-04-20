@@ -19,6 +19,22 @@ I'd like to spend 4 hours this week, between the morning of Friday the 19th and 
 * drawing an architecture diagram showing how the different parts of the project work together, and who is working on what
 * writing some unit tests similar to the `graph-demo` project in the repo to better understand the abstractions given
 
+[Watched this video on suffix trees](https://www.youtube.com/watch?v=axVN-SoPdOY) posted in [Cassidy's Dev Diary](). My leading question going in is, why not prefix trees? ("tries")
+It seems like any approach finding a longest common substring (which could be used for either *de novo* assemby or read alignment)
+could be done with either suffix or prefix, but perhaps suffix is faster.
+
+Also, can it handle errors? That is:
+
+* `abcababac`
+* `cbabacaca`
+
+If we require perfect LCS match with 0 errors, the longest LCS is `babac` with length 5.
+
+If we allow an LCS with at most 1 error, the longest LCS is `?babac` with length 6, where `?` is a wildcard
+character. In the first string it is `ababac` and in the second string it is `cbabac`
+
+This could be a transcription or other error introduced to our reads.
+
 ## 2024-04-08
 
 Work on getting all team members added back to Science Safety canvas course and keys issued for the Nancy Murray lab.
