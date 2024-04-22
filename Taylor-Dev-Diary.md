@@ -4,6 +4,15 @@
 ***
 
 ***
+ 
+## Week 4
+What I want to do: Help the team with understanding and implementing Ukkonen's Algorithm for the Suffix Tree Constructor.
+
+My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
+
+***
+
+***
 
 ## Week 3
 What I want to do: Since we're moving to read-alignment it seems, I'll look further into long read alignment algorithms and help with figuring that out. I think the immediate next step specifically is working on getting a suffix tree constructor programmed so we can have an idea of how it'll implement with our read alignment algorithm.
