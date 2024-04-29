@@ -10,6 +10,14 @@ What I want to do: Help the team with understanding and implementing Ukkonen's A
 
 My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
 
+4/22 (4hr)
+
+4/23 (1hr)
+
+4/24 (3hr)
+
+4/25 (4hr)
+
 ***
 
 ***
