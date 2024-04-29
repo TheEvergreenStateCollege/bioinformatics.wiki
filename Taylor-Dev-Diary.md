@@ -1,5 +1,12 @@
 # Taylor Dev Diary
 
+## Week 5
+What I want to do: Continue in helping the team with understand and implement Ukkonen's Algorithm for the Suffix Tree Constructor.
+
+My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
+
+
+
 
 ***
 
