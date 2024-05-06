@@ -1,5 +1,16 @@
 # Paul Pham Smarty Plants Dev Diary
 
+## 2024-05-03
+
+Traveling today, so I won't be able to make the regular meeting.
+
+I read through some of the code. It looks like transcriptomes encode some methods that are useful for
+operating on the large whole-genome dataset from NCBI for the M. pudica plant, or per species.
+
+Tried to understand the new `walk_down` method of `Node` and how the CLI tool works.
+
+Fixed some syntax errors in [PR #7](https://github.com/TheEvergreenStateCollege/smarty-plants/pull/7)
+
 ## 2024-04-19
 
 I spent about one hour this week on mostly administrative tasks and some reading through the Discord chat and repo.
