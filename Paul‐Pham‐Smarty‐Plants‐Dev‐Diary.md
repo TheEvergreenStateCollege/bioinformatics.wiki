@@ -1,5 +1,24 @@
 # Paul Pham Smarty Plants Dev Diary
 
+## 2024-05-10
+
+Last week, I spent about 1 hour of thinking on Smarty Plants, mostly about the code organization.
+I'll propose the team create pull requests and protect the `main` branch, so that they get at least
+one code review, can ask for unit / integration tests to demonstrate what is intended correct operation
+of the code, to spread understanding of the code.
+
+I've also been wanting to use git submodules to organize the upper-division-cs monorepo.
+
+It seems the team has been meeting on Wednesdays as well, that seems beneficial.
+I'll propose scheduling another space or zoom call for Wednesdays.
+
+This week, I'd like to  I'd like to get feedback on
+* combining edit_distance with the suffix tree or any string trees that rest of the team is working on
+* write some unit tests for what approximate string matching would
+look like
+* write some unit tests for the graph to use with edit_distance
+* have individual meetings with team members to better understand how we're thinking about progress.
+
 ## 2024-05-03
 
 Traveling today, so I won't be able to make the regular meeting.
