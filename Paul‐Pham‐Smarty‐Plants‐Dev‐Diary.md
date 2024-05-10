@@ -12,12 +12,13 @@ I've also been wanting to use git submodules to organize the upper-division-cs m
 It seems the team has been meeting on Wednesdays as well, that seems beneficial.
 I'll propose scheduling another space or zoom call for Wednesdays.
 
-This week, I'd like to  I'd like to get feedback on
+This week, I'd like to  I'd like to work on and get feedback about
 * combining edit_distance with the suffix tree or any string trees that rest of the team is working on
 * write some unit tests for what approximate string matching would
 look like
 * write some unit tests for the graph to use with edit_distance
 * have individual meetings with team members to better understand how we're thinking about progress.
+* using [Criterion for performance graphs](https://bheisler.github.io/criterion.rs/book/user_guide/plots_and_graphs.html).
 
 ## 2024-05-03
 
