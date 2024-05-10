@@ -34,5 +34,7 @@ Friday plans:
 # Week 6
 
 - My foot has been in a lot of pain and I have an appoint next week to see one so I didn't get a whole ton done this week
-- I've been working on creating a new edit-distance.rs program using dynamic programming, here's a few of the videos I've been watching:
-- Neet Code(https://www.youtube.com/watch?v=XYi2-LPrwm4)
+- I've been working on creating a new edit-distance.rs program using dynamic programming, here's a few of the resources I've been looking through:
+- https://www.youtube.com/watch?v=XYi2-LPrwm4
+- https://medium.com/@ethannam/understanding-the-levenshtein-distance-equation-for-beginners-c4285a5604f0
+- 
