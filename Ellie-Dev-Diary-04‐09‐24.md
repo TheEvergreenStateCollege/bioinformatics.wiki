@@ -30,3 +30,9 @@ Friday plans:
 	- segmentation
 	- error percentage
 - ecoli DNA and RNA 
+
+# Week 6
+
+- My foot has been in a lot of pain and I have an appoint next week to see one so I didn't get a whole ton done this week
+- I've been working on creating a new edit-distance.rs program using dynamic programming, here's a few of the videos I've been watching:
+- Neet Code(https://www.youtube.com/watch?v=XYi2-LPrwm4)
