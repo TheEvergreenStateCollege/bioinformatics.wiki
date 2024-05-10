@@ -6,7 +6,7 @@ Also just, rust in general. No easy feat.
 
 A lot to work out still. Grasp of the paper were working off of still isn't totally clear. Its funny at least (sometimes) but it is very dense. 
 
-##2024-5 week of the 6th
+## 2024-5 week of the 6th
 
 oof that is a lot of missing notes because we probably all did this like once, except Taylor I bet. 
 
