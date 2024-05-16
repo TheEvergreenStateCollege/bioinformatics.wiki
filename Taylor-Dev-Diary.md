@@ -16,9 +16,13 @@ Over the weekend I kept going through the [Rust by example](https://doc.rust-lan
 but admittedly it's been a challenge learning Rust, I think it's just so syntactically verbose and I'm pretty much finding what's relevant to the codebase and learning those parts as I go.
 
 5/6 (2hr)
+
 5/8 (2hr)
+
 5/10 (4hr)
+
 5/11 (3hr)
+
 5/12 (2hr)
 
 
