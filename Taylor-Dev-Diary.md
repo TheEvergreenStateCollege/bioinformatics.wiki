@@ -52,8 +52,11 @@ I met up with Dominic, Gavin and Cassidy on Friday to pair program walk_down for
 
 
 5/29 (3hr)
+
 5/1 (2hr)
+
 5/2 (2hr)
+
 5/3 (5hr)
 
 
