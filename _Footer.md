@@ -1,1 +1,0 @@
-[Taylor Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Taylor-Dev-Diary)
