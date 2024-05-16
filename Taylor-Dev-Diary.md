@@ -1,10 +1,56 @@
 # Taylor Dev Diary
 
+
+## Week 6
+What I want to do: Continue in helping the team understand and implement Ukkonen's Algorithm for the Suffix Tree Constructor. Continue learning Rust (It's been a struggle) and checking for bugs in the constructor.
+
+My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
+
+At this point the studying has paid off and my understanding for Ukkonen's is pretty solid, I spent more time doing some by hand, most of the work was towards the end of the week once the constructor was up and running. I met with Gavin on Thursday to go over the results. We noticed an off by one error that we weren't sure the solution was for, after some analysis I found at home that we needed to consider subtracting our ends for internal nodes by 1 to account for overlap. That seemed to generate the right tree for S = 'XABXAC' but we would later find out that it fail in other tests but I left that to next week. My study with Ukkonen's helped to graph them by hand and check for validity quick but this has been a useful tool for generating them quickly: 
+
+https://brenden.github.io/ukkonen-animation/
+
+Just make sure though that you account for having no termination character as ours does.
+
+Over the weekend I kept going through the [Rust by example](https://doc.rust-lang.org/rust-by-example/)
+but admittedly it's been a challenge learning Rust, I think it's just so syntactically verbose and I'm pretty much finding what's relevant to the codebase and learning those parts as I go.
+
+5/6 (2hr)
+5/8 (2hr)
+5/10 (4hr)
+5/11 (3hr)
+5/12 (2hr)
+
+
+
+
+***
+
+***
+
+
+
+
 ## Week 5
 What I want to do: Continue in helping the team understand and implement Ukkonen's Algorithm for the Suffix Tree Constructor.
 
 My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
 
+I spent most of my time practicing construction suffix trees by hand with a special focus on UKkonen’s the three rules of extensions.
+
+My main reference has been the Masters thesis I found a bit ago, “Implementation of Suffix Trees Using Two Linear Time Algorithms and Their Application to String Matching” by Tongyu Li as I’m slowly understanding more and more of Ukkonen’s original paper. 
+
+Thesis: https://shareok.org/bitstream/handle/11244/11877/Thesis-1999-L6935i.pdf?sequence=1
+
+The best video I found was here: [watch](https://www.youtube.com/watch?v=aPRqocoBsFQ)
+
+I met up with Dominic, Gavin and Cassidy on Friday to pair program walk_down for [suffix_tree.rs](http://suffix_tree.rs/) we’ve made a significant amount of progress.
+
+
+5/29 (3hr)
+5/1 (2hr)
+5/2 (2hr)
+5/3 (5hr)
 
 
 
