@@ -27,3 +27,5 @@ Each week
 [Gavin Dev Diary]()
 
 [Paul Pham Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Paul%E2%80%90Pham%E2%80%90Smarty%E2%80%90Plants%E2%80%90Dev%E2%80%90Diary)
+
+[Taylor Dev Diary](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Taylor-Dev-Diary)
