@@ -70,7 +70,7 @@ What I want to do: Help the team with understanding and implementing Ukkonen's A
 
 My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
 
-I spent most of my time practicing construction suffix trees by hand with a special focus on UKkonen’s the three rules of extensions.
+I spent most of my time practicing construction suffix trees by hand with a focusing on some general concepts with graph theory, and what a correct suffix tree result looks like.
 
 My main reference has been the Masters thesis I found a bit ago, “Implementation of Suffix Trees Using Two Linear Time Algorithms and Their Application to String Matching” by Tongyu Li as I’m slowly understanding more and more of Ukkonen’s original paper. 
 
