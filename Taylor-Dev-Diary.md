@@ -50,6 +50,8 @@ The best video I found was here: [watch](https://www.youtube.com/watch?v=aPRqoco
 
 I met up with Dominic, Gavin and Cassidy on Friday to pair program walk_down for [suffix_tree.rs](http://suffix_tree.rs/) we’ve made a significant amount of progress.
 
+Went through a few relevant parts of [Rust by example](https://doc.rust-lang.org/rust-by-example/)
+
 
 5/29 (3hr)
 
@@ -77,6 +79,8 @@ My main reference has been the Masters thesis I found a bit ago, “Implementati
 Thesis: https://shareok.org/bitstream/handle/11244/11877/Thesis-1999-L6935i.pdf?sequence=1
 
 The best video I found was here: [watch](https://www.youtube.com/watch?v=aPRqocoBsFQ)
+
+Also went through a few relevant parts of [Rust by example](https://doc.rust-lang.org/rust-by-example/)
 
 4/22 (4hr)
 
