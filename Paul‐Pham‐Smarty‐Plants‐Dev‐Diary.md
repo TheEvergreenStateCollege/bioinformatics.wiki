@@ -1,5 +1,15 @@
 # Paul Pham Smarty Plants Dev Diary
 
+## 2024-05-17
+
+This past week I spent about 1 hour thinking about smarty plants and merging a pull request.
+
+I read about a state grant from Richard and others that might continue funding for Smarty Plants past this summer, and 
+also would like to offer it to Catherine Kehl, who is a new faculty starting next year who has
+bioinformatics interest and experience.
+
+I would like to spend 4 hours this week.
+
 ## 2024-05-10
 
 Last week, I spent about 1 hour of thinking on Smarty Plants, mostly about the code organization.
