@@ -3,8 +3,9 @@ Welcome to the smarty-plants wiki!
 ## Dev Diary
 
 Each week
-* write how many hours you'd like to spend on Smarty Plants
+* write how many hours you'd like to spend on Smarty Plants in the coming week
 * what you'll do
+* any videos you watched or learning materials you read in the past week
 * how many hours you spent on Smarty Plants last week 
 * how your learning and work went, questions and challenges that came up 
   * you can create GitHub issues for questions, or add to questions of your classmates, for easier conversation tracking 
