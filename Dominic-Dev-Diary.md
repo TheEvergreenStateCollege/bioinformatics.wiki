@@ -24,4 +24,6 @@ been tweaking the find function for the suffix tree. A little hard to do while t
 
 The lookup table currently has things set to zero as a place holder and we just "don't call it if the character isn't there" and that's going to be misused. It almost already was. If we set things to none I think that will be better but then it needs a check to see if were looking for something that isn't in the size of the lookup table. So, using a hash table sounds way easier. 
 
-We still don't have a good way of looking at the tree. debug print is only so good. I think we should prioritize printing the tree in a useful readable way. 
+spent a good three hours checking C++ weirdness in Gavin's refactoring to find that nothing was wrong. Fun.
+
+## 2024-5 week of the 20th
