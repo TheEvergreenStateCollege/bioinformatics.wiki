@@ -20,7 +20,9 @@ At the Friday meeting I helped the group cover a review of Ukkonen's Algorithm w
 
 The visualizer I like: [Visualization of Ukkonen's Algorithm](https://brenden.github.io/ukkonen-animation/)
 
-And the thesis I've used for review: [Implementation of Suffix Trees Using Two Linear Time Algorithms and Their Application To String Matching by Tongue Li ](https://shareok.org/bitstream/handle/11244/11877/Thesis-1999-L6935i.pdf?sequence=1)
+And the thesis I've used for review: 
+
+[Implementation of Suffix Trees Using Two Linear Time Algorithms and Their Application To String Matching by Tongue Li ](https://shareok.org/bitstream/handle/11244/11877/Thesis-1999-L6935i.pdf?sequence=1)
 
 5/19 (4hr)
 
