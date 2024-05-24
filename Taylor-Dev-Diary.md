@@ -14,7 +14,7 @@ On Sunday I started looking into that, also studied some more Rust with the Rust
 
 On Tuesday I also thought a lot about how to compress the tree as we have memory stacking up. I’m thinking that it may end being far more expensive to run tree compression than just having a bigger tree Also want to ensure I don’t reduce its information. Thinking about some ideas and sketched some of the possible techniques on my blackboard. Really was just brainstorming.
 
-On Thursday I continued further thinking about compressing suffix trees, decided I’m going to work backwards in complexity, so first I’m looking at nodes with suffix links that have only leaves as children. I wrote a python file (p_analysis_of_duplicate_walks.py) under the tools section to calculate the bounds of duplicate nodes. Not sure if it’s helpful yet. Might manipulate it for different distributions of data. I think I spent way too much time on this, whoops oh well.
+On Thursday I continued further thinking about compressing suffix trees, decided I’m going to work backwards in complexity, so first I’m looking at nodes with suffix links that have only leaves as children. I wrote a python file `p_analysis_of_duplicate_walks.py` under the tools section to calculate the bounds of duplicate nodes. Not sure if it’s helpful yet. Might manipulate it for different distributions of data. I think I spent way too much time on this, whoops oh well.
 
 
 5/19 (4hr)
