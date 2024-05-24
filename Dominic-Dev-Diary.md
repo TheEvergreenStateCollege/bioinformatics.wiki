@@ -34,4 +34,10 @@ This will effect our test cases though. But as it stands. a full u8 is sufficien
 
 Its about half way done. 
 
+To elaborate on the memory issue. We made it about 8ish % through our transcriptom before Gavin ran out of memory on his computer. This I think is due to us identifying suffix links but not removing redundant nodes. 
+
+![image](https://github.com/TheEvergreenStateCollege/smarty-plants/assets/55217680/6c7e4611-fa5c-4676-b45f-b828928af50c)
+Here we see that any time we have a repeating string more then 4, we should only need 3 nodes for that section. But it will create n-3 more nodes then needed where n is the amount of a repeating character.
+
+If we cant identify the correct way to resolve this I think we can add a bit more data to handle information for an allowed amount of self referencing. But I am unsure yet. I'm tempted to email this Esko dude to see if he can shine a light on when suffix links should be getting deleted. As his email does just.. exist, on the internet. 
 
