@@ -19,7 +19,8 @@ On Thursday I continued further thinking about compressing suffix trees, decided
 At the Friday meeting I helped the group cover a review of Ukkonen's Algorithm with an example of S = {abcabczcx} as the tree it constructs serves as a good counter example to the theory I had that suffix links representing a universal relationship between nodes of identical paths.
 
 The visualizer I like: [Visualization of Ukkonen's Algorithm](https://brenden.github.io/ukkonen-animation/)
-The thesis I've used for review: [Implementation of Suffix Trees Using Two Linear Time Algorithms and Their Application To String Matching by Tongue Li ](https://shareok.org/bitstream/handle/11244/11877/Thesis-1999-L6935i.pdf?sequence=1)
+
+And the thesis I've used for review: [Implementation of Suffix Trees Using Two Linear Time Algorithms and Their Application To String Matching by Tongue Li ](https://shareok.org/bitstream/handle/11244/11877/Thesis-1999-L6935i.pdf?sequence=1)
 
 5/19 (4hr)
 
