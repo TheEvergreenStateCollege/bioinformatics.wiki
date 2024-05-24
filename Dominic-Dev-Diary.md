@@ -41,3 +41,6 @@ Here we see that any time we have a repeating string more then 4, we should only
 
 If we cant identify the correct way to resolve this I think we can add a bit more data to handle information for an allowed amount of self referencing. But I am unsure yet. I'm tempted to email this Esko dude to see if he can shine a light on when suffix links should be getting deleted. As his email does just.. exist, on the internet. 
 
+To speak more on suffix links, I think the following snippet from the ukkonens visualizer has a good bredth of test cases
+![image](https://github.com/TheEvergreenStateCollege/smarty-plants/assets/55217680/86d9c308-cf71-48c0-9aa8-b8396d52a45f)
+I think this enphisizes that we point up the tree or we point across (and potentially down) I am unsure if we point across the tree and up at this time.
