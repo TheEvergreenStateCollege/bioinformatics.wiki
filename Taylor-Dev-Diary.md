@@ -1,5 +1,56 @@
+
+
+
 # Taylor Dev Diary
 
+## Week 8
+What I want to do: Continue in helping the team understand and implement Ukkonen's Algorithm for the Suffix Tree Constructor. Continue learning Rust (It's been a struggle) and checking for bugs in the constructor.
+
+My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
+
+Over the weekend I talked to Gavin about getting redundant memory deleted. Further considered recursive function that checks if a node has a suffix link and if it points to a node other than root than have a recursive function that deletes all paths from that node to a leave in the suffix tree. Turns out that two nodes being suffix linked doesn’t guarantee that they share the same children so I have to rework some of my ideas.
+
+On Sunday I started looking into that, also studied some more Rust with the Rust by example but gonna write any tree compression algorithms in C++ and then translate to Rust as that’s my language of choice.
+
+On Tuesday I also thought a lot about how to compress the tree as we have memory stacking up. I’m thinking that it may end being far more expensive to run tree compression than just having a bigger tree Also want to ensure I don’t reduce its information. Thinking about some ideas and sketched some of the possible techniques on my blackboard. Really was just brainstorming.
+
+On Thursday I continued further thinking about compressing suffix trees, decided I’m going to work backwards in complexity, so first I’m looking at nodes with suffix links that have only leaves as children. I wrote a python file to calculate the bounds of duplicate nodes. Not sure if it’s helpful yet. Might manipulate it for different distributions of data. I think I spent way too much time on this, whoops oh well.
+
+
+5/19 (4hr)
+5/21 (3hr)
+5/23 (6hr)
+
+
+***
+
+***
+
+## Week 7
+What I want to do: Continue in helping the team understand and implement Ukkonen's Algorithm for the Suffix Tree Constructor. Continue learning Rust (It's been a struggle) and checking for bugs in the constructor.
+
+My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
+
+Helped Gavin check that the reference C++ code that we’re working with is correct. It appears that it does not handle suffix links properly.
+
+ I wrote a test for checking if root has an alphabet sized number of children
+
+Over the weekend talked to Gavin as the [suffix_trees.rs](http://suffix_trees.rs/) seems to construct a proper suffix tree, but it’s running into memory issue so I'm thinking about how we can reduce memory possibly by removing redundant paths via a recursive function? We were also talking about other ideas to reduce memory or at least move it over to time length.
+
+On Monday Worked on unit test for like 4 hours for checking if root has an alphabet number of children
+Spent an hour before and after just going over what the unit tests should be.
+
+Started writing up some notes on memory, spent some time Friday working on Rust by example
+
+
+5/13 (4hr)
+5/14 (4hr)
+5/17 (4hr)
+
+
+***
+
+***
 
 ## Week 6
 What I want to do: Continue in helping the team understand and implement Ukkonen's Algorithm for the Suffix Tree Constructor. Continue learning Rust (It's been a struggle) and checking for bugs in the constructor.
@@ -182,3 +233,4 @@ Spent an hour this morning looking into what might be needed from the reads so l
 I think we had a good meeting this morning. 
 
 Also spent about two hours this afternoon reading about read alignment and suffix trees. I also posed a question to the discord regarding our read lengths and had a small conversation with Dom and Gavin about that. It seems in using read alignment that certain algorithms work better with certain read lengths but I think given our goal to build a more general program it’s perhaps best to just be indifferent towards read lengths and have for now an algorithm that’s decent for either short or long reads so I’ll look more into that this weekend and as a group as we can decide the best path forward with the algorithm.
+
