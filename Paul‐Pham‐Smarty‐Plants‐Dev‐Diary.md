@@ -1,5 +1,20 @@
 # Paul Pham Smarty Plants Dev Diary
 
+## 2024-05-24
+
+This past week I spent about 2 hours thinking about smarty plants and looking at some pull requests:
+
+* [#12](https://github.com/TheEvergreenStateCollege/smarty-plants/pull/12)
+  * Worked with [@poperigby](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/Cassidy-Development-Diary)
+* [#11 Unit test changes](https://github.com/TheEvergreenStateCollege/smarty-plants/pull/11)
+  * made unit tests more modular, added a suffix tree test we expected to pass for a particular string 
+
+I'm interested to learn more about [the code for suffix trees added in the past week](https://github.com/TheEvergreenStateCollege/smarty-plants/compare/main...suffix_tree_rewrite).
+
+Reviewed brute force `edit_distance` algorithm from Skiena and [read some slides on how to improve with dynamic programming]().
+
+More to come soon.
+
 ## 2024-05-17
 
 This past week I spent about 1 hour thinking about smarty plants and merging a pull request.
