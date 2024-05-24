@@ -27,3 +27,11 @@ The lookup table currently has things set to zero as a place holder and we just 
 spent a good three hours checking C++ weirdness in Gavin's refactoring to find that nothing was wrong. Fun.
 
 ## 2024-5 week of the 20th
+
+With our new memory concerns I have spent time implimenting a smaller vector so that we can try and save on memory space. Sense our Alphabet wont be larger then 4, (8 if you include uppercase, ( if you include N and 10 if lowercase N could mean anything) 4 bytes is all thats needed for size and len of a vector. rusts smallest is u8 (obvi because smaller then a byte wont work for x86) Currently working on impl two u8 but I want to eventually use the top half of one u8 for capacity, and the bottom for size sense a max value of 15 is enough for us. 
+
+This will effect our test cases though. But as it stands. a full u8 is sufficient for a normal alpha numeric alphabet. 
+
+Its about half way done. 
+
+
