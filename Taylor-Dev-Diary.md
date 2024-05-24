@@ -4,7 +4,7 @@
 # Taylor Dev Diary
 
 ## Week 8
-What I want to do: Continue in helping the team understand and implement Ukkonen's Algorithm for the Suffix Tree Constructor. Continue learning Rust (It's been a struggle) and checking for bugs in the constructor.
+What I want to do: Continue in helping the team understand and implement Ukkonen's Algorithm for the Suffix Tree Constructor. Continue learning Rust (It's been a struggle) and checking for bugs in the constructor. Also research more about reducing space complexity of constructor
 
 My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
 
