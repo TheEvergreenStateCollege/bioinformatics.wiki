@@ -45,4 +45,9 @@ To speak more on suffix links, I think the following snippet from the ukkonens v
 ![image](https://github.com/TheEvergreenStateCollege/smarty-plants/assets/55217680/86d9c308-cf71-48c0-9aa8-b8396d52a45f)
 I think this enphisizes that we point up the tree, across and down, across and up. I don't think we ever would have a case for just pointing down the tree, that wouldn't make sense. This test case also shows that they can chain. 
 
+That test case was actually I typo I meant to type ecaaaabdcaaaabpcaaaab not ecaaabdcaaabpcaaaaab But both are worth looking at I think. 
+![image](https://github.com/TheEvergreenStateCollege/smarty-plants/assets/55217680/e685f6ea-0727-4e90-9c2c-6999d2539f8d)
+
+
+
 Worth noting that the visualizer while good, we are unsure how correct this is. 
