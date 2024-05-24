@@ -18,7 +18,9 @@ On Thursday I continued further thinking about compressing suffix trees, decided
 
 
 5/19 (4hr)
+
 5/21 (3hr)
+
 5/23 (6hr)
 
 
@@ -44,7 +46,9 @@ Started writing up some notes on memory, spent some time Friday working on Rust 
 
 
 5/13 (4hr)
+
 5/14 (4hr)
+
 5/17 (4hr)
 
 
