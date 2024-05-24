@@ -43,4 +43,6 @@ If we cant identify the correct way to resolve this I think we can add a bit mor
 
 To speak more on suffix links, I think the following snippet from the ukkonens visualizer has a good bredth of test cases
 ![image](https://github.com/TheEvergreenStateCollege/smarty-plants/assets/55217680/86d9c308-cf71-48c0-9aa8-b8396d52a45f)
-I think this enphisizes that we point up the tree or we point across (and potentially down) I am unsure if we point across the tree and up at this time.
+I think this enphisizes that we point up the tree, across and down, across and up. I don't think we ever would have a case for just pointing down the tree, that wouldn't make sense. This test case also shows that they can chain. 
+
+Worth noting that the visualizer while good, we are unsure how correct this is. 
