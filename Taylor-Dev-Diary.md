@@ -16,7 +16,7 @@ On Tuesday I also thought a lot about how to compress the tree as we have memory
 
 On Thursday I continued further thinking about compressing suffix trees, decided I’m going to work backwards in complexity, so first I’m looking at nodes with suffix links that have only leaves as children. I wrote a python file `p_analysis_of_duplicate_walks.py` under the tools section to calculate the bounds of duplicate nodes. Not sure if it’s helpful yet. Might manipulate it for different distributions of data. I think I spent way too much time on this, whoops oh well.
 
-At the Friday meeting I helped the group cover a review of Ukkonen's Algorithm with an example of S = {abcabczcx} as the tree it constructs is a good counter example to suffix links representing a universal relationship between nodes of identical paths.
+At the Friday meeting I helped the group cover a review of Ukkonen's Algorithm with an example of S = {abcabczcx} as the tree it constructs serves as a good counter example to the theory I had that suffix links representing a universal relationship between nodes of identical paths.
 
 The visualizer I like: [Visualization of Ukkonen's Algorithm](https://brenden.github.io/ukkonen-animation/)
 The thesis I've used for review: [Implementation of Suffix Trees Using Two Linear Time Algorithms and Their Application To String Matching by Tongue Li ](https://shareok.org/bitstream/handle/11244/11877/Thesis-1999-L6935i.pdf?sequence=1)
