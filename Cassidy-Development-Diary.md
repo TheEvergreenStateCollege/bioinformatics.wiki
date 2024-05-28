@@ -17,3 +17,7 @@ I watched a few videos on Eulerian paths, and started implementing an adjacency 
 * I added a `serialize` method to `Fragment`.
 * I watched this video: https://www.youtube.com/watch?v=Oj1wKc3CRL0
 * I made a very simple tree data structure that uses `Option<Rc<Leaf<T>>>` to allow multiple ownership of leaves.
+
+# Edit Distance
+
+I managed to create an edit distance function: https://github.com/TheEvergreenStateCollege/smarty-plants/pull/16
