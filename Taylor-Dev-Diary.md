@@ -7,14 +7,18 @@ What I want to do: Investigate how to reduce memory in the suffix tree, specific
 
 My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
 
-I spent 3 hours Tuesday and 4 hours Wednesday and an hour Thursday summarizing my finding into a document on the topic of finding redundant paths using suffix links for the implicit suffix trees. Now after rereading and considering my ideas, I'm realizing that I'd originally thought that Ukkonen's original paper suggested suffix links could be useful in search, but I'm realizing that it was an original idea I had formulated from reading the paper and not something proven. But I typed up this document here with what I found and I don't think that it's plausible to use suffix links for finding duplicate paths because there isn't any provable relationship that suffix linked nodes must have for alphabet sizes other than 2. Therefore I think it doesn't present any promise as a useful method.
+I spent 3 hours Tuesday and 4 hours Wednesday and an hour Thursday summarizing my finding into a document on the topic of finding redundant paths using suffix links for the implicit suffix trees. Now after rereading and considering my ideas, I'm realizing that I'd originally thought that Ukkonen's original paper suggested suffix links could be useful in search, but I'm realizing that it was an original idea I had formulated from reading the paper and not something proven. But I typed up this document here with what I found and I don't think that it's plausible to use suffix links for finding duplicate paths because there isn't any provable relationship that suffix linked nodes must have for alphabet sizes other than 2. Therefore I think it doesn't present any promise as a useful method. Spent another hour on Thursday talking about it in the group chat on Discord.
 
 Here's the document I wrote:
 
 [Can We Use Suffix Links To Easily Find Duplicate Paths?](https://evergreen0-my.sharepoint.com/personal/taylor_wolff_evergreen_edu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Ftaylor%5Fwolff%5Fevergreen%5Fedu%2FDocuments%2FCan%20We%20Use%20Suffix%20Links%20To%20Easily%20Find%20Duplicate%20Paths%2Epdf&parent=%2Fpersonal%2Ftaylor%5Fwolff%5Fevergreen%5Fedu%2FDocuments&ga=1)
 
 
+5/28 (3hr)
 
+5/29 (4hr)
+
+5/30 (2hr)
 
 
 ***
