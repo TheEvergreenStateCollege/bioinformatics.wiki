@@ -3,7 +3,7 @@
 
 # Taylor Dev Diary
 ## Week 9
-What I want to do: Investigate how to reduce memory in the suffix tree, specifically if we can remove redundant paths with reasonable compute/space complexity. 
+What I want to do: Investigate how to reduce memory in the suffix tree, specifically if we can use suffix links to remove redundant paths with reasonable compute/space complexity.
 
 My goal this week is to put 12 hours into Smarty Plants (Outside of meetings/pair programming)
 
