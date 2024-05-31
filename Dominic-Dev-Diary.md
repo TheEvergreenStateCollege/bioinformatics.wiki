@@ -51,3 +51,9 @@ That test case was actually I typo I meant to type ecaaaabdcaaaabpcaaaab not eca
 
 
 Worth noting that the visualizer while good, we are unsure how correct this is. 
+
+## 2024-5 week of the 27th
+
+I helped Cassidy work out the logic for edit distance a bit. But that's not a huge deal. I ended up Emailing Esko Ukkonen himself and was able to gleam that our suffix tree is building correctly. That suffix links are just for creation. I still think theirs some good stuff to be done with them in reducing repeating characters. But, we will see. 
+
+I think now its just a matter of managing our memory.
