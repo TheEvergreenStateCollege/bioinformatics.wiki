@@ -1,5 +1,17 @@
 # Paul Pham Smarty Plants Dev Diary
 
+## 2024-05-31
+
+This past week I spent about 3 hours total thinking about smarty plants and looking at pull requests.
+
+I worked with Dom for about 1 hour last Friday, making him late for OS class, on converting our edit distance functionality.
+
+[Start the edit distance with dynamic programming grid PR #15](https://github.com/TheEvergreenStateCollege/smarty-plants/pull/15)
+
+I looked at and merged a [PR #17](https://github.com/TheEvergreenStateCollege/smarty-plants/pull/17) from Cassidy improving our `.gitignore`
+
+I also spent an hour trying to understand suffix links in Ukkonnen's algorithm for suffix tree construction, and a big [PR #14](https://github.com/TheEvergreenStateCollege/smarty-plants/pull/14), which I'd like to spend time on today so we can request changes and merge it.
+
 ## 2024-05-24
 
 This past week I spent about 2 hours thinking about smarty plants and looking at some pull requests:
