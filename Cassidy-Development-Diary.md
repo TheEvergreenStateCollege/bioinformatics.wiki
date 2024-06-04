@@ -21,3 +21,5 @@ I watched a few videos on Eulerian paths, and started implementing an adjacency 
 # Edit Distance
 
 I managed to create an edit distance function: https://github.com/TheEvergreenStateCollege/smarty-plants/pull/16
+
+* After hours of tearing my hair out I finally got `edit_distance` to pass all the tests.
