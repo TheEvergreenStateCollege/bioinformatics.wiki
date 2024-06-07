@@ -4,6 +4,7 @@
 
 I spent about 4 hours in the past week thinking about Smarty Plants.
 
+Took [meeting notes](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/2024%E2%80%9006%E2%80%9007-Meeting-Notes)
 
 I talked with Dom before the demo day about presenting an overview of the team's work.
 
