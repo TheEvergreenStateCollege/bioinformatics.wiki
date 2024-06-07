@@ -1,5 +1,22 @@
 # Paul Pham Smarty Plants Dev Diary
 
+## 2024-06-07
+
+I spent about 4 hours in the past week thinking about Smarty Plants.
+
+
+I talked with Dom before the demo day about presenting an overview of the team's work.
+
+I'm reading through [Pull Request 23](https://github.com/TheEvergreenStateCollege/smarty-plants/pull/23/commits/75a7bca5ea4950a04c33d26f87e1c7be9658decc) to understand the new `find_substring` tests.
+
+<img width="1287" alt="image" src="https://github.com/TheEvergreenStateCollege/smarty-plants/assets/148553/ba1d7a59-63ca-40de-a907-1335f2d89f16">
+
+The new test is a meta-test that scans through all possible substrings for a given string and exhaustively
+checks the `(start, end)` indices returned by our suffix tree.
+
+I'm interested to print out a few of this indices to make sure they are not matching trivially,
+but this gives me more confidence in the suffix tree.
+
 ## 2024-05-31
 
 This past week I spent about 3 hours total thinking about smarty plants and looking at pull requests.
