@@ -5,28 +5,6 @@ Monday, Beginning of the Summer Undergraduate Research Fellowship.
 
 ## Meeting Times
 
-## Teammates and Community
-
-Some teammates will be working under a SURF Fellowship.
-
-Others may want academic credit for the year just past (this is possible if you meet and
-set goals with Paul), or additional credit in the summer (Paul is still working to be able
-to award these).
-
-Still others may want independent research experience to contribute to human knowledge,
-upload a pre-print to arXiv, apply to graduate school, or find this work fun and rewarding.
-
-All of these goals are compatible and we welcome you to come together under the Smarty Plants banner
-to help each other meet them.
-
-The guiding principles of our community at first will be:
-
-* "how can I build trust with my teammates to learn their goals, then help them achieve these goals?"
-* "how can I find out what my teammates wish to learn, and then present at a meeting to help them learn it?"
-* "how can I help create a sub-task toward our mutual goals, and then pair program or otherwise collaborate to make progress?"
-
-in the context of bio-informatics.
-
 ## SURF Schedule and Deliverables
 
 ### Deliverables
@@ -85,11 +63,13 @@ An example of modeling the following suffix tree in a data schema is:
 <img width="450" alt="image" src="https://github.com/TheEvergreenStateCollege/smarty-plants/assets/148553/c94a9415-e4df-47fe-ab79-61d10d78af9d">
 
 ### Table: NodeChildren
+
 | Node Id | Child Id | Edge String |
 | ------- | -------- | ----------- |
-| 0       | 1        |             |
-|         |          |             |
+| 0       | 6        | `$`         |
+| 0       | 3        | `a`         |
+| 0       | 2        | `bac$`      |
+| 0       | 5        | `c$`        |
+| 3       | 1        | `bac$`      |
+| 3       | 4        | `c$`        |
 
-
-helps to make our intermediate data structures (especially suffix trees and graphs) visible to help
-developers understand, debug, and optimize
