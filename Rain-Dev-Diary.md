@@ -1,3 +1,19 @@
+## Summer
+06/19/24
+
+* What did you do or think about yesterday?
+
+   I went through the notes and resources Taylor shared with me on de brujin graphs and Eularian walks
+    
+* how are you feeling today?
+
+    Good, I feel like I have a lot of questions but I'm figuring things out
+    
+* what will you do or think about today?
+
+    My focus today is on the web interface. I want to think about how to best design it for the end user and what format to display the data in. 
+    
+
 ## 04/09/24
 
 ### This week
