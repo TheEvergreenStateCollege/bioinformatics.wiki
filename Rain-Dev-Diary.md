@@ -1,4 +1,16 @@
 ## Summer
+06/20/24
+* What did you do or think about yesterday?
+
+   the web interface and how best to display the data
+    
+* how are you feeling today?
+
+    Good
+    
+* what will you do or think about today?
+  start creating the web interface, getting it set up so I can work on displaying the data as soon as it's available
+
 06/19/24
 
 * What did you do or think about yesterday?
