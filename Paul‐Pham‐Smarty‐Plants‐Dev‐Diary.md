@@ -1,5 +1,14 @@
 # Paul Pham Smarty Plants Dev Diary
 
+## 2024-07-02
+
+I wrote up [PR #27](https://github.com/TheEvergreenStateCollege/smarty-plants/pull/27) to merge Gavin's last work on `read_alignment` branch into `main` and was able to run and load the program to process up to about 73 million characters before
+the operating system kills it.
+
+![image](https://github.com/TheEvergreenStateCollege/smarty-plants/assets/148553/d76d1db4-4068-467d-b8f5-720bd8405ad7)
+
+Writing up some smarty plants notes on adding Prisma Rust client to write into Postgres with Docker.
+
 ## 2024-06-07
 
 I spent about 4 hours in the past week thinking about Smarty Plants.
