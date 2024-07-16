@@ -43,6 +43,9 @@ regions that play nicely with Rust's memory allocation.
 
 A "sparse double array."
 
+![image](https://github.com/user-attachments/assets/b033e21d-3695-4f64-bf96-7c7d24ea869a)
+This sketch shows (or tries to) this idea of being able to eliminate segments of data by adding a second layer of indexing. As nodes know there children by index. This second layer allows us to evict children (or entire data portions) but leave the slot in the first layer so they can be loaded back in at a later time. 
+
 ## Created GitHub Issues
 
 We have a new GitHub Project for issue tracking.
