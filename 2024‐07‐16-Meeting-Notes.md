@@ -24,3 +24,14 @@ Can we defer operations to "in-database" part, and apply them in batch if we eve
 
 Like journaled filesystems, ext2, ext3, ext4 .
 
+## Grapevine Hypothesis
+
+This assumes that the "Grapevine Hypothesis" is true.
+
+If we prune a sub-vine off the parent vine, and then continue growing it, when we graft it back to the parent vine, the entire combined vine will look exactly as if the sub-vine had never been pruned.
+This is true if the sub-vine doesn't need any information from "higher up" the vine, its parent or siblings, to decide how to grow.
+
+## Pseudo Garbage Collection
+
+When we choose a portion of the suffix tree to offload, we need to mark it as "no longer needing to be updated",
+and possible its memory as "available for re-use". This is similar to garbage collection.
