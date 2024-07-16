@@ -52,5 +52,6 @@ We have a new GitHub Project for issue tracking.
 
 We decomposed the following tasks from the larger project
 
+* https://github.com/TheEvergreenStateCollege/smarty-plants/issues/32
+* https://github.com/TheEvergreenStateCollege/smarty-plants/issues/33
 * 
-*
