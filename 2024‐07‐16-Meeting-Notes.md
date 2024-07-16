@@ -35,3 +35,19 @@ This is true if the sub-vine doesn't need any information from "higher up" the v
 
 When we choose a portion of the suffix tree to offload, we need to mark it as "no longer needing to be updated",
 and possible its memory as "available for re-use". This is similar to garbage collection.
+
+What data structure representation would make it easy to "deallocate in chunks" like this?
+
+Maybe deque's from C++ (array of arrays), to be able deallocate middle chunks, or store un-contiguous memory
+regions that play nicely with Rust's memory allocation.
+
+A "sparse double array."
+
+## Created GitHub Issues
+
+We have a new GitHub Project for issue tracking.
+
+We decomposed the following tasks from the larger project
+
+* 
+*
