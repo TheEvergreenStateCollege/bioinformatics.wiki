@@ -1,5 +1,13 @@
 # Group Dev Diary
 
+## 2024-08-02 Friday
+
+Group Meeting with Dom, Rain, Paul
+
+* *+1 hour Rain*
+* *+1 hour Dom*
+* *+1 hour Paul*
+
 ## 2024-07-26 Friday
 
 ### Group meeting
