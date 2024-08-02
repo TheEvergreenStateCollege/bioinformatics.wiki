@@ -8,6 +8,12 @@ Group Meeting with Dom, Rain, Paul
 * *+1 hour Dom*
 * *+1 hour Paul*
 
+rain total hours: 12
+monday: 1 hour researching other genome visualizers and creating wireframe and web UI concept in figma 
+tuesday: 2 hours smarty plants meeting, 2 hours adding Visualization of Ukkonen's Algorithm to smarty plants next js app 
+wednesday: 4 hours creating suffix tree react component
+friday: 1 hour smarty plants meeting, 2 hours working on react suffix tree and UI, exploring ways to handle an extremely large suffix tree
+
 ## 2024-07-26 Friday
 
 ### Group meeting
