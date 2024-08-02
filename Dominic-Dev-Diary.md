@@ -57,3 +57,21 @@ Worth noting that the visualizer while good, we are unsure how correct this is.
 I helped Cassidy work out the logic for edit distance a bit. But that's not a huge deal. I ended up Emailing Esko Ukkonen himself and was able to gleam that our suffix tree is building correctly. That suffix links are just for creation. I still think theirs some good stuff to be done with them in reducing repeating characters. But, we will see. 
 
 I think now its just a matter of managing our memory.
+
+## 2024-8 week of the 2nd
+
+Been a bit. 
+
+So, I started doing some work on getting a C++ slice of the project cut out. Used my old Makefile template. Needs work but it will do the job. I want to start thinking of how to do good testing integration within make. like "make tests" would be really neat. and maybe good to figure out sooner rather then later. So I think I want to put some brain power into that. Might be what I do today (Friday). 
+
+I want to explore the possibility of using godot to visualize the suffix tree as with game objects and a really loose renderer we can probably use neat tech like LOD to be able to have a good demonstration of data AND be able to have it load memory effectively. I am sure React can do some cool things but I wouldn't know. I see that this is maybe a "everything is a nail" because I have a hammer but sense godot can output WASM that could be a very effective way of doing this. That's Rain territory and I don't wanna step on toes so Ill pitch it and move on.
+
+add gdb to makefile?
+
+I still feel like it would be worth our time to try to migrate code to C++ entirely just for the memory ~~errors~~ shenanigan. But sense were doing some outsourcing through bug bounties and HOPEFULLY we can get a skilled rust programmers to give us some help... I am thinking I can write a c++ data structure that someone can convert to rust and edit the existing rust impl. 
+
+It has been months now and we have yet to get rust to interact with a database meaningfully. Frankly, I am unsure how to make it work with the rust impl being held in an array with indexing and not raw pointers. That array cannot shrink and you can't place other things in that slot. Maybe we could add a node id and have a look up table to manage indexing and memory loading. 
+
+
+Doms time Tracker:
++1 Thursday 
