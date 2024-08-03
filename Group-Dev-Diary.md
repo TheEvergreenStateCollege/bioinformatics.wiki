@@ -10,6 +10,8 @@ Group Meeting with Dom, Rain, Paul
 
 rain total hours: 12
 
+* *Paul: 7 hours total for Rain recorded, thank you for your work on Smarty Plants 🌱*
+
 monday: 1 hour researching other genome visualizers and creating wireframe and web UI concept in figma 
 
 tuesday: 2 hours smarty plants meeting, 2 hours adding Visualization of Ukkonen's Algorithm to smarty plants next js app 
