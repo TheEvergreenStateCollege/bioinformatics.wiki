@@ -76,3 +76,7 @@ It has been months now and we have yet to get rust to interact with a database m
 Doms time Tracker:
 +1 Thursday 
 +3 friday
+
+* *Paul: and +2 hours on Tuesday for Smarty Plants meeting and screenshare.*
+* *6 hours for week of Saturday 7/27 to Friday 8/2*
+* *Thank you for your help with Smarty Plants*
