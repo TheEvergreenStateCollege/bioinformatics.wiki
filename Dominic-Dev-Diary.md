@@ -75,3 +75,4 @@ It has been months now and we have yet to get rust to interact with a database m
 
 Doms time Tracker:
 +1 Thursday 
++3 friday
