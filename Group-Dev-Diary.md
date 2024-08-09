@@ -1,5 +1,12 @@
 # Group Dev Diary
 
+## 2024-08-09 Friday
+
+Group meeting with Rain, Paul
+
+* *+1 hour Rain*
+* *+1 hour Paul*
+
 ## 2024-08-02 Friday
 
 Group Meeting with Dom, Rain, Paul
@@ -18,7 +25,10 @@ tuesday: 2 hours smarty plants meeting, 2 hours adding Visualization of Ukkonen'
 
 wednesday: 4 hours creating suffix tree react component
 
-friday: 1 hour smarty plants meeting, 2 hours working on react suffix tree and UI, exploring ways to handle an extremely large suffix tree
+friday 8/2: 1 hour smarty plants meeting, 2 hours working on react suffix tree and UI, exploring ways to handle an extremely large suffix tree
+
+* *Paul: correcting undercounting from last week (non-meeting times) 7/27-8/2, 1+2+4+2 = 9 hours to be added to payroll for week of 8/3 - 8/9*
+
 
 ## 2024-07-26 Friday
 
