@@ -8,3 +8,4 @@ Rain: suffix trees and labels display, but for large trees they are running to e
 
 <img width="517" alt="image" src="https://github.com/user-attachments/assets/25260686-fc1d-4845-bb02-98f0e8b8072a">
 
+<img width="573" alt="image" src="https://github.com/user-attachments/assets/daebbc17-614d-432f-b170-b0fd3df87cf9">
