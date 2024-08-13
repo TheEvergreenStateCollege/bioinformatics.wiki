@@ -94,6 +94,8 @@ Starting loader. I think it makes the most sense to be able to drop it in place 
 
 The suffix tree re write includes a mechanism for reusing nodes instead of deallocating them. This probably causes a wrinkle with my plans as that means nodes are not strictly self contained. *sigh*. Also the code inst commented well. So. I am going to go through and see whats happening. `empty_node_indicies` is the culprit in question. 
 
+Well. the function, `fn delete_children(&mut self, node: usize)` is the only place where things get pushed onto `empty_node_indicies` isn't used. SO. this is dead code and thus a non problem that is simply taking up cycles.. We should strip that out. 
+
 Doms time tracker:
 Monday: +3 
 
