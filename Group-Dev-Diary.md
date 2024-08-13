@@ -1,5 +1,13 @@
 # Group Dev Diary
 
+## 2024-08-13 Tuesday
+
+[Meeting Notes]()
+
+* *+0.5 hours Rain*
+* *+0.5 hours Dom*
+* *+0.5 hours Paul*
+
 ## 2024-08-09 Friday
 
 Group meeting with Rain, Paul
