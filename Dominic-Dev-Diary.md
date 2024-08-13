@@ -88,6 +88,10 @@ Ok not much got done last week so lets get something done this week. I'm going t
 I also think its worthy of my time to try and trim redundant and useless branches. So I might bring that up in the meeting today. 
 I know there are lingering branches from me that should probably go away so. At the very least I can do that. 
 
+Spent a good two hours talking to ricards and I think that will now go on OK. So that's great. set up some discreet tasks and that should help. 
+
+Starting loader. I think it makes the most sense to be able to drop it in place of the vector and do things that way with generics. I think that can work with minimal change to the existing rust code as that is probably a good thing. Starting to write it generic in case nodes change, or if we need a u32.. and now im wondering if I can change out the functions they call for loading and unloading the same way, generically. So I am going to go read up on function pointers in rust and see what I can work out. 
+
 Doms time tracker:
-Monday: tbd
+Monday: +2 
 
