@@ -92,7 +92,7 @@ Spent a good two hours talking to ricards and I think that will now go on OK. So
 
 Starting loader. I think it makes the most sense to be able to drop it in place of the vector and do things that way with generics. I think that can work with minimal change to the existing rust code as that is probably a good thing. Starting to write it generic in case nodes change, or if we need a u32.. and now im wondering if I can change out the functions they call for loading and unloading the same way, generically. So I am going to go read up on function pointers in rust and see what I can work out. 
 
-The suffix tree re write includes a mechanism for not reallocating nodes instead of deallocating them. This probably causes a wrinkle with my plans as that means nodes are not strictly self contained. *sigh*. Also the code inst commented well. So. I am going to go through and see whats happening. `empty_node_indicies` is the culprit in question. 
+The suffix tree re write includes a mechanism for reusing nodes instead of deallocating them. This probably causes a wrinkle with my plans as that means nodes are not strictly self contained. *sigh*. Also the code inst commented well. So. I am going to go through and see whats happening. `empty_node_indicies` is the culprit in question. 
 
 Doms time tracker:
 Monday: +3 
