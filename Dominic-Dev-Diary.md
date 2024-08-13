@@ -80,3 +80,14 @@ Doms time Tracker:
 * *Paul: and +2 hours on Tuesday for Smarty Plants meeting and screenshare.*
 * *6 hours for week of Saturday 7/27 to Friday 8/2*
 * *Thank you for your help with Smarty Plants*
+
+## 2024-8 week of the 12th
+
+Ok not much got done last week so lets get something done this week. I'm going to start implementing the linking abstraction so we can reuse memory without garbaling the suffix tree by adding a unique identifier. 
+
+I also think its worthy of my time to try and trim redundant and useless branches. So I might bring that up in the meeting today. 
+I know there are lingering branches from me that should probably go away so. At the very least I can do that. 
+
+Doms time tracker:
+Monday: tbd
+
