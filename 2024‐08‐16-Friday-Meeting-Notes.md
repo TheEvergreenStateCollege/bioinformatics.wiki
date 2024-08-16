@@ -26,3 +26,10 @@ When does an error happen in unloading?
 When does an error happen in loading?
 * Possibly running out of memory.
 
+Tangent:
+How are functors different from lambdas, and how are each useful?
+
+Holding the first place a suffix-linked subtree shows up,
+so we can avoid holding every place the suffix-linked subtree is repeated.
+
+
