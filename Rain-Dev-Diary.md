@@ -1,11 +1,12 @@
 
-## 08/10-08/16
-
+# 08/10-08/16
+## Work Log
 ### Monday
 4 hours - updating suffix tree to use d3-zoom for panning and zooming
 ### Tuesday
 2 hours - working on the appearance of the tree and trying to improve clarity and readability
 
+## Notes
 The display of the suffix tree is more difficult to get right than I expected. I want to find the right balance for spacing of the labels, clarity, and appearance of the tree
 
 For instance, these are the same tree with the spacing adjusted:
@@ -24,6 +25,7 @@ Ignore that only the last character is being highlighted...
 
 The Visualization of Ukkonen's Algorithm for comparison, the tree is slightly different because it includes a termination character but I think the beginning parts of this are more readable
 ![image](https://github.com/user-attachments/assets/8833760a-2087-40b5-b14b-ed43c3a91f4e)
+
 
 
 ## Summer
