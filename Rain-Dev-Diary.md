@@ -1,3 +1,31 @@
+
+## 08/10-08/16
+
+### Monday
+4 hours - updating suffix tree to use d3-zoom for panning and zooming
+### Tuesday
+2 hours - working on the appearance of the tree and trying to improve clarity and readability
+
+The display of the suffix tree is more difficult to get right than I expected. I want to find the right balance for spacing of the labels, clarity, and appearance of the tree
+
+For instance, these are the same tree with the spacing adjusted:
+![image](https://github.com/user-attachments/assets/5e877920-044f-413f-86da-5485fb77a30c)
+![image](https://github.com/user-attachments/assets/4cc515a8-0e2d-4213-a64f-7678ad87a13a)
+
+Overall, I'd say the bottom one is better but the last few links get very cramped. With larger strings spacing will get even more important.
+
+With more complex strings, I worry that readability can be affected especially for parent nodes.
+
+![image](https://github.com/user-attachments/assets/87e0dae9-2440-4434-acd7-7d89cace27d8)
+![image](https://github.com/user-attachments/assets/774d5977-6eb7-4844-a2f9-810f8e5d9ff2)
+
+Ignore that only the last character is being highlighted... 
+
+
+The Visualization of Ukkonen's Algorithm for comparison, the tree is slightly different because it includes a termination character but I think the beginning parts of this are more readable
+![image](https://github.com/user-attachments/assets/8833760a-2087-40b5-b14b-ed43c3a91f4e)
+
+
 ## Summer
 06/20/24
 * What did you do or think about yesterday?
