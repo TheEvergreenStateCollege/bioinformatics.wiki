@@ -96,6 +96,11 @@ The suffix tree re write includes a mechanism for reusing nodes instead of deall
 
 Well. the function, `fn delete_children(&mut self, node: usize)` is the only place where things get pushed onto `empty_node_indicies` isn't used. SO. this is dead code and thus a non problem that is simply taking up cycles.. We should strip that out. 
 
+Closures are NOT even KINDA lambdas. because rust and its borrow checker. yay..
+
+what does that mean? it means the loader cannot accept two functions it needs to be one object. I think. Which is sad. Because function pointers are awesome. Rust just makes them less so. So now we need to add a new trait to force the implementation for loading and unloading. that way the borrow checker is ok and we only have one owner of this thing. But now... I think the thing Paul is working on gets more complicated. Because it needs to be initialized somewhere, and used here. Thus needs to be an object. But I think that can be handled ok if this is the only borrow? Its so hard to tell with rust.
+
 Doms time tracker:
 Monday: +3 
+Friday +4
 
