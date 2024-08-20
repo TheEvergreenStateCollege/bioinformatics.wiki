@@ -2,6 +2,8 @@
 
 Dom, Rain, Paul
 
+## Rust Memory Loader / Unloader
+
 ```rust
 struct LoadContainer<ID, DATA, LOAD, UNLOAD>
 where 
@@ -53,3 +55,38 @@ Dom's intention:
 
 Dom owes us what this something else is, in an architecture diagram and code examples of how to usage.
 
+## Ricard's Pull Request
+
+https://github.com/TheEvergreenStateCollege/smarty-plants/pull/46/files
+
+Dom will start a code review and ask questions / for changes.
+
+<img width="1070" alt="image" src="https://github.com/user-attachments/assets/7fa67680-c3b8-45fb-9b4b-6f1e9e206c9c">
+
+## Rain
+
+Currently working on only displaying suffix tree inside view box, but when scrolling back to a previous portion,
+that part of suffix tree is truncated.
+
+Possibility: `d3` updating / refreshing / redrawing if underlying dataset changes, 
+
+## Paul
+
+on `sqlx` 
+
+## Satisfying Conclusion, September 26th
+
+The current contract and summer work period will end on September 26th.
+
+Let's work on getting our work publicly hosted and viewable by then.
+
+* Suffix tree visualizer on a public URL
+* Finish processing entire transcriptome using memory loading/unloading and SQL database.
+
+* Think about how to portray / describe this work experience in your CV / resume
+* Plan your next step, apply for jobs / internships now.
+* Public URL for your portfolio
+  * github for smarty plants
+  * visualizer itself
+  * Smarty Plants website, how to visualize / portray the memory loading/unloading on a website
+    * definitely a description / diagram of the data structures and algorithms
