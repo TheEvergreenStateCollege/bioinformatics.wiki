@@ -104,3 +104,8 @@ Doms time tracker:
 Monday: +3 
 Friday +4
 
+## 2024-8 week of the 19th
+
+Worked out some rust quirks Always fun. Made a list of functions that suffix_tree uses in vectors. I am curious to see how I end up doing iterators. But I think It should be fairly manageable. I worked out some better naming convention because it was a little sloppy before. I feel better about that. Now I'm making a test Store (the trait for load and unload). Its difficult to identify how the suffix tree uses the container. I am unsure I have identified all places the index becomes id. I think its done purely through `nodes.len()` but I am unsure. Not easy to parse. Juggling rust is tricky.
+
+Tuesday: I don't know when the meeting stopped but I am now stopping at 5pm. At least for now.  
