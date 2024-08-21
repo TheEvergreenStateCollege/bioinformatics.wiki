@@ -108,4 +108,8 @@ Friday +4
 
 Worked out some rust quirks Always fun. Made a list of functions that suffix_tree uses in vectors. I am curious to see how I end up doing iterators. But I think It should be fairly manageable. I worked out some better naming convention because it was a little sloppy before. I feel better about that. Now I'm making a test Store (the trait for load and unload). Its difficult to identify how the suffix tree uses the container. I am unsure I have identified all places the index becomes id. I think its done purely through `nodes.len()` but I am unsure. Not easy to parse. Juggling rust is tricky.
 
-Tuesday: I don't know when the meeting stopped but I am now stopping at 5pm. At least for now.  
+I don't know a good way to keep access time to know what to offload. It doesn't need to be super precise. So we don't want real time. A counter would need top increase every time something is accessed which is going to get big at this kind of scale. With this many elements, its not insignificant data. Which leaves me with thinking we want some sort of rotery queue type of system. I am going to start by looking at Least recently used (LRU) and see if I can make something that makes sense. The issue is that we probably want it to be sections of the tree that occur later. as early portions are dis-proportionally accessed more.
+
+also I need to change the interface to allow for singular nodes and an array of them. That's a pretty obvious change to make. 
+
+Tuesday: I don't know when the meeting stopped but I am now stopping at 6pm
