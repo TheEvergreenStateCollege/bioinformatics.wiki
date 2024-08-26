@@ -1,3 +1,10 @@
+# 08/17-08/23
+
+**From Paul, about Rain's hours**
+* +1 hours on Tuesday for Smarty Plants meeting and screenshare, ended at 11am.
+* +1.5 hours on Friday
+* +2.5 hours total for Smarty Plants work recorded to Gusto.
+* Thanks for your help with Smarty Plants
 
 # 08/10-08/16
 ## Work Log
