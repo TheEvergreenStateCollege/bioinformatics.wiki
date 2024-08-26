@@ -113,3 +113,9 @@ I don't know a good way to keep access time to know what to offload. It doesn't 
 also I need to change the interface to allow for singular nodes and an array of them. That's a pretty obvious change to make. 
 
 Tuesday: I don't know when the meeting stopped but I am now stopping at 6pm
+
+**From Paul, about Dom's hours for 2024-08-17 to 2024-08-23:
+* +1 hours on Tuesday for Smarty Plants meeting and screenshare, ended at 11am. If you worked continuously after that, it's another 7 hours.
+* +1.5 hours on Friday
+* +8.5 hours total recorded to Gusto.
+* Thank you for your help with Smarty Plants
