@@ -1,4 +1,12 @@
-# Group Dev Diary
+# Group Dev Diary - Summer 2024
+
+## 2024-08-26 Tuesday
+
+* *+0.75 hours Rain*
+* *+0.75 hours Dom*
+* *+0.75 hours Paul*
+
+[Meeting Notes](https://github.com/TheEvergreenStateCollege/smarty-plants/wiki/2024%E2%80%9008%E2%80%9027-Tuesday-Meeting-Notes)
 
 ## 2024-08-20 Tuesday
 
