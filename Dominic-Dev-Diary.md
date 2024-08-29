@@ -119,3 +119,8 @@ Tuesday: I don't know when the meeting stopped but I am now stopping at 6pm
 * +1.5 hours on Friday
 * +8.5 hours total recorded to Gusto.
 * Thank you for your help with Smarty Plants
+
+
+## 2024-8 week of the 26th
+
+Spent a good 2 hours trying to figure out why Ricards repo is copying the data file in git lfs and its not doing that. SO. That is fun. lfs is used correctly. I do not know what occurred live in the meeting Tuesday. 
