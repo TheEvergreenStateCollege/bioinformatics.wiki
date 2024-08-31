@@ -1,5 +1,10 @@
 # Group Dev Diary - Summer 2024
 
+## 2024-08-30 Friday
+
+* *+1.5 hours Dom*
+* *+1.5 hours Paul*
+
 ## 2024-08-26 Tuesday
 
 * *+0.75 hours Rain*
