@@ -124,3 +124,7 @@ Tuesday: I don't know when the meeting stopped but I am now stopping at 6pm
 ## 2024-8 week of the 26th
 
 Spent a good 2 hours trying to figure out why Ricards repo is copying the data file in git lfs and its not doing that. SO. That is fun. lfs is used correctly. I do not know what occurred live in the meeting Tuesday. 
+
+* *From Paul: 2h here, 0.75h Tuesday meeting, 1.5h Friday meeting = 4.25h total*
+* *Don't forget to work on your memory store, let's come up with some unit tests for it to firm up the interface*
+* Thank you for your help with Smarty Plants
