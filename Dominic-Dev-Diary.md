@@ -135,4 +135,9 @@ Did a good deal of work on store today. Realized I was doing some stupid things.
 
 I also started stylizing the code how I would normally as I think that helps me think. I like using some big ol buffers to try to structure code and comments. We never really established a style guide and I sorta wish we did but that means no one can stop me. Though I should make some that are rust document generation compliant. These are Doxygen, and not used so very well. 
 
-Thursday + 7 hours.
+Thinking about the nature of the problem, I suspect that the best way to shave the tree down is going to require access to the tree itself.
+You know those sound bar animated things where there are a bunch of bars and as different tones (or something) play it pushed this little tabs upwards and it hangs there for a bit? I think Thats how this needs to work.
+
+
+
+Thursday + 8 hours.
