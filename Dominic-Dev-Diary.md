@@ -128,3 +128,11 @@ Spent a good 2 hours trying to figure out why Ricards repo is copying the data f
 * *From Paul: 2h here, 0.75h Tuesday meeting, 1.5h Friday meeting = 4.25h total*
 * *Don't forget to work on your memory store, let's come up with some unit tests for it to firm up the interface*
 * Thank you for your help with Smarty Plants
+
+## 2024-9 week of the 2nd
+
+Did a good deal of work on store today. Realized I was doing some stupid things. I wanted to try and abstract the behavior of how to keep track of what data needs to be removed but I couldn't work out a good interface. I'm not giving up on it. I just think that the actual info of what data was used last needs to exist in the loader intrinsically. I thought a double ended queue might work but realized its just going to create way too much overhead. So I am opting for wrapping our data in a structure and letting it deal with what last recently used can mean. 
+
+I also started stylizing the code how I would normally as I think that helps me think. I like using some big ol buffers to try to structure code and comments. We never really established a style guide and I sorta wish we did but that means no one can stop me. Though I should make some that are rust document generation compliant. These are Doxygen, and not used so very well. 
+
+Thursday + 7 hours.
