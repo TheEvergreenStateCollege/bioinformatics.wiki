@@ -141,3 +141,7 @@ You know those sound bar animated things where there are a bunch of bars and as 
 
 
 Thursday + 8 hours.
+
+* *From Paul: I'm going to record 2h here for now, 1h for the last meeting and 1h for work on the memory store*
+* 8h is a lot of time to record without pushing any code or documenting what you mean above with diagrams or pseudocode.
+* Thank you for your help with Smarty Plants
