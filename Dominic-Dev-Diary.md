@@ -136,7 +136,7 @@ Did a good deal of work on store today. Realized I was doing some stupid things.
 I also started stylizing the code how I would normally as I think that helps me think. I like using some big ol buffers to try to structure code and comments. We never really established a style guide and I sorta wish we did but that means no one can stop me. Though I should make some that are rust document generation compliant. These are Doxygen, and not used so very well. 
 
 Thinking about the nature of the problem, I suspect that the best way to shave the tree down is going to require access to the tree itself.
-You know those sound bar animated things where there are a bunch of bars and as different tones (or something) play it pushed this little tabs upwards and it hangs there for a bit? I think Thats how this needs to work.
+You know those sound bar animated things where there are a bunch of bars and as different tones (or something) play it pushed this little tabs upwards and it hangs there for a bit? I think That's how this needs to work.
 
 
 
@@ -145,3 +145,9 @@ Thursday + 8 hours.
 * *From Paul: I'm going to record 2h here for now, 1h for the last meeting and 1h for work on the memory store*
 * 8h is a lot of time to record without pushing any code or documenting what you mean above with diagrams or pseudocode.
 * Thank you for your help with Smarty Plants
+
+## 2024-9 week of the 9th
+
+I spent a lot of Monday and Wednesday trying working out how to make this work. I am not going to try to figure out how long because acording to the above it matters not. I feel as though the load container is a bit of a dead end idea. I cannot find a good way to have an array with effective least recently used information for a tree that is not a binary tree. I think our current suffix tree is just larger then it has to be. But I do not know how to make it smaller in rust. I think this absolutely needs to be done with pointers. Working around the borrow checker is killing the project and all progress dramatically. If the suffix tree was done with pointers instead of array index then we don't even need this layer of abstraction to offload memory, we can just delete nodes. Saving us a ton of memory and not cutting down the amount of the tree we can store in memory almost in half. Then we don't need to be fighting the operating systems ability to page. We could create a custom allocator if it was really a problem to allocate nodes one at a time. Which would be a great place for Gavin's idea of recycling nodes to live. The string itself, can be shrunk by a factor of 4 with a proper struct to fit our data. There is still overhead in byte vector that we could get rid of with bit masks but the way rust wants to organize data disallows for that.
+
+Nothing was committed because commits are suppose to be for discrete stages of successful change and attempt after attempt fails to pass the borrow checker. I'm not saying this isn't possible to implement in rust I am sure it is but not without use of advanced features and a deep understanding of the language no one on the project has had. Maybe things will make sense tomorrow. 
